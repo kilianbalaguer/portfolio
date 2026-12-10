@@ -33,10 +33,15 @@ module.exports = {
           "0%, 100%": { opacity: "1", transform: "scale(1)" },
           "50%": { opacity: "0.4", transform: "scale(1.6)" },
         },
+        fadeIn: {
+          from: { opacity: "0", transform: "translateY(4px)" },
+          to: { opacity: "1", transform: "translateY(0)" },
+        },
       },
       animation: {
         marquee: "marquee 40s linear infinite",
         pulseDot: "pulseDot 2s ease-in-out infinite",
+        "fade-in": "fadeIn 0.35s ease-out",
       },
     },
   },
